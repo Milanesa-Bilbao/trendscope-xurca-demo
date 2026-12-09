@@ -1,0 +1,9 @@
+{
+  "region": "Región de ejemplo",
+  "periodo": "2010–2024",
+  "alfa": 0.05,
+  "variables": {
+    "temperatura": {"pendiente": 0.28, "unidad": "°C por década", "valor_p": 0.02},
+    "precipitacion": {"pendiente": -8.0, "unidad": "mm por década", "valor_p": 0.31}
+  }
+}
